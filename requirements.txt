@@ -1,3 +1,4 @@
+flasks
 telethon
 requests
 qrcode
